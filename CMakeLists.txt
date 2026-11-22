@@ -6,7 +6,7 @@ set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 find_package(Qt6 6.10 REQUIRED COMPONENTS DBus Qml Widgets)
-find_package(KWin 6.7.6 EXACT REQUIRED CONFIG)
+find_package(KWin 6.7.6...<6.9 REQUIRED CONFIG)
 find_package(KF6I18n REQUIRED)
 find_package(KF6Service REQUIRED)
 find_package(Wayland REQUIRED Client)

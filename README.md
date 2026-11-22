@@ -12,7 +12,7 @@ Hold **Meta** and drag a window with the left mouse button toward the top edge o
 
 ## Build and install
 
-The native module uses KWin internals and needs **KWin 6.7.6** with matching development files. You'll also need Qt 6.10+, CMake 3.21+, a C++23 compiler, pkg-config, KF6 I18n and Service, and the Wayland client headers, scanner, and protocols.
+The native module uses KWin internals and needs **KWin from 6.7.6 to 6.9,** with matching development files. You'll also need Qt 6.10+, CMake 3.21+, a C++23 compiler, pkg-config, KF6 I18n and Service, and the Wayland client headers, scanner, and protocols.
 
 Run this from the repository root.
 
